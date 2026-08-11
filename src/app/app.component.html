@@ -1,17 +1,25 @@
+<!-- Ana sayfa genişliğini ve hizalamasını sağlayan kapsayıcı (Bootstrap container) -->
+<div class="container">
 
-<div class ="container">
-<app-navi></app-navi>
-<div class="row"> 
-<div class="col-3">
-<app-category></app-category>
-</div>
-<div class="col-9">
-<app-product></app-product>
-</div>
- 
+  <!-- Üst navigasyon barı / menü bileşeni -->
+  <app-navi></app-navi>
+
+  <!-- İçerikleri yan yana hizalamak için oluşturulan satır (Bootstrap row) -->
+  <div class="row">
+
+    <!-- Sol tarafta ekranın 3/12'lik (%25) alanını kaplayan kategori sütunu -->
+    <div class="col-md-3">
+      <app-category></app-category>
+    </div>
+
+    <!-- Sağ tarafta ekranın 9/12'lik (%75) alanını kaplayan ürün listesi sütunu -->
+    <div class="col-md-9">
+      <app-product></app-product>
+    </div>
+
+  </div>
+
+  <!-- Angular yönlendirmelerine (routing) bağlı bileşenlerin yükleneceği dinamik alan -->
+  <router-outlet></router-outlet>
 
 </div>
-
-<router-outlet />
-</div>
-
